@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**83 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**94 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -21,6 +21,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Logins and Identity](#logins-and-identity)
 - [HTTP and gRPC Mocking](#http-and-grpc-mocking)
 - [Webhooks, Queues and Networks](#webhooks-queues-and-networks)
+- [AI Models and AI APIs](#ai-models-and-ai-apis)
 
 ## How to Choose
 
@@ -181,5 +182,23 @@ Receive callbacks, send messages and break the connection on purpose.
 - [nats-server](https://github.com/nats-io/nats-server) - Small messaging server that starts from one file.
 - [toxiproxy](https://github.com/Shopify/toxiproxy) - Adds delays, timeouts and lost connections between your app and a service.
 - [k6](https://github.com/grafana/k6) - Sends load to your local service from a script.
+
+**[Back to top](#contents)**
+
+## AI Models and AI APIs
+
+Run a model yourself, or replace the AI with fixed answers.
+
+- [ollama](https://github.com/ollama/ollama) - Downloads and runs open models on your computer, with an API.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - Runs language models in C and C++ on normal hardware, with an OpenAI-style server.
+- [LocalAI](https://github.com/mudler/LocalAI) - Local server with the OpenAI API for text, images and speech.
+- [jan](https://github.com/janhq/jan) - Desktop app for running language models offline.
+- [gpt4all](https://github.com/nomic-ai/gpt4all) - Desktop app and Python library for running language models on a laptop.
+- [aimock](https://github.com/CopilotKit/aimock) - Mock server for AI apps with fixed answers for many providers and protocols.
+- [llm-mock](https://github.com/piyook/llm-mock) - Local server that answers like the OpenAI, Anthropic and Gemini APIs.
+- [mock-llm](https://github.com/dwmkerr/mock-llm) - Mocks OpenAI, MCP and A2A answers from a YAML file.
+- [mockllm](https://github.com/StacklokLabs/mockllm) - Answers OpenAI and Anthropic requests from a YAML file.
+- [mock-openai-api](https://github.com/zerob13/mock-openai-api) - Records AI answers and plays them back in the OpenAI and Anthropic formats.
+- [llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) - Behaves like a vLLM server without a GPU or a model.
 
 **[Back to top](#contents)**
