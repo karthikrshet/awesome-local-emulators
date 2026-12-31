@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**104 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**114 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -24,6 +24,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [AI Models and AI APIs](#ai-models-and-ai-apis)
 - [Blockchain](#blockchain)
 - [CI and Kubernetes](#ci-and-kubernetes)
+- [Computers, Phones and Boards](#computers-phones-and-boards)
 
 ## How to Choose
 
@@ -226,5 +227,22 @@ Pipelines and clusters without a cloud account.
 - [k3s](https://github.com/k3s-io/k3s) - Small Kubernetes in one file.
 - [k3d](https://github.com/k3d-io/k3d) - Runs k3s clusters in Docker.
 - [kwok](https://github.com/kubernetes-sigs/kwok) - Simulates thousands of Kubernetes nodes without running them.
+
+**[Back to top](#contents)**
+
+## Computers, Phones and Boards
+
+Whole machines in software.
+
+- [qemu](https://github.com/qemu/qemu) - Emulates complete computers with many kinds of processors.
+- [v86](https://github.com/copy/v86) - Emulates a PC inside the browser.
+- [windows](https://github.com/dockur/windows) - Runs Windows in a Docker container that you open in the browser.
+- [quickemu](https://github.com/quickemu-project/quickemu) - Creates Linux, macOS and Windows virtual machines with few commands.
+- [UTM](https://github.com/utmapp/UTM) - Virtual machines for Mac, iPhone and iPad.
+- [lima](https://github.com/lima-vm/lima) - Linux virtual machines for macOS with shared folders.
+- [colima](https://github.com/abiosoft/colima) - Container runtimes for macOS and Linux with little setup.
+- [scrcpy](https://github.com/Genymobile/scrcpy) - Shows and controls an Android phone from your computer.
+- [android-emulator-container-scripts](https://github.com/google/android-emulator-container-scripts) - Runs the Android emulator in Docker.
+- [renode](https://github.com/renode/renode) - Simulates boards and networks of embedded devices.
 
 **[Back to top](#contents)**
