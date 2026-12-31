@@ -1,0 +1,44 @@
+name: Update list
+
+on:
+  push:
+    branches: [main]
+    paths: [README.md, "scripts/**", ".github/workflows/update.yml"]
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-list
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Look up every project
+        id: look
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/check_list.py update || echo "problems=yes" >> "$GITHUB_OUTPUT"
+      - name: Save the count and the star table if they changed
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the project count and the star table" -- README.md
+          git push
+      - name: Report problems
+        if: steps.look.outputs.problems == 'yes'
+        run: |
+          echo "Some projects need attention. The list is in the step 'Look up every project'."
+          exit 1
