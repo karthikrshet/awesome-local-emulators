@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**33 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**40 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -14,6 +14,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Cloud Platforms](#cloud-platforms)
 - [Object Storage](#object-storage)
 - [Databases](#databases)
+- [Real Services in Containers](#real-services-in-containers)
 
 ## How to Choose
 
@@ -75,5 +76,19 @@ In-memory, embedded and emulated databases.
 - [bigquery-emulator](https://github.com/goccy/bigquery-emulator) - Server that answers Google BigQuery requests on your machine.
 - [cloud-spanner-emulator](https://github.com/GoogleCloudPlatform/cloud-spanner-emulator) - Emulator for Google Cloud Spanner.
 - [fakesnow](https://github.com/tekumara/fakesnow) - Runs and mocks Snowflake databases locally.
+
+**[Back to top](#contents)**
+
+## Real Services in Containers
+
+The real software, started and cleaned up for you.
+
+- [compose](https://github.com/docker/compose) - Starts several containers together from one file.
+- [awesome-compose](https://github.com/docker/awesome-compose) - Ready Compose files for common combinations of services.
+- [testcontainers-java](https://github.com/testcontainers/testcontainers-java) - Throwaway databases, browsers and other containers for JUnit tests.
+- [testcontainers-node](https://github.com/testcontainers/testcontainers-node) - Throwaway containers for tests in Node.js.
+- [testcontainers-python](https://github.com/testcontainers/testcontainers-python) - Throwaway containers for tests in Python.
+- [testcontainers-go](https://github.com/testcontainers/testcontainers-go) - Throwaway containers for tests in Go.
+- [podman](https://github.com/containers/podman) - Runs containers and pods without a background service.
 
 **[Back to top](#contents)**
