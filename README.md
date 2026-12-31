@@ -6,13 +6,14 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**19 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**33 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
 - [How to Choose](#how-to-choose)
 - [Cloud Platforms](#cloud-platforms)
 - [Object Storage](#object-storage)
+- [Databases](#databases)
 
 ## How to Choose
 
@@ -53,5 +54,26 @@ Servers that speak the S3 or Google Cloud Storage API.
 - [fake-gcs-server](https://github.com/fsouza/fake-gcs-server) - Emulator for the Google Cloud Storage API, as a Go library or a Docker image.
 - [seaweedfs](https://github.com/seaweedfs/seaweedfs) - Distributed file system with an S3 API that also runs on one machine.
 - [rustfs](https://github.com/rustfs/rustfs) - Object storage written in Rust with an S3 API.
+
+**[Back to top](#contents)**
+
+## Databases
+
+In-memory, embedded and emulated databases.
+
+- [pglite](https://github.com/electric-sql/pglite) - Postgres compiled to WebAssembly, for Node.js and the browser.
+- [pg-mem](https://github.com/oguimbal/pg-mem) - In-memory emulation of Postgres for JavaScript tests.
+- [embedded-postgres](https://github.com/zonkyio/embedded-postgres) - Starts a real Postgres server inside Java tests, without Docker.
+- [embedded-postgres](https://github.com/fergusstrange/embedded-postgres) - Runs a real Postgres server from Go tests, with its own database for each test.
+- [duckdb](https://github.com/duckdb/duckdb) - Analytical database that runs inside your program, without a server.
+- [mongodb-memory-server](https://github.com/typegoose/mongodb-memory-server) - Starts a real MongoDB server from Node.js that keeps its data in memory.
+- [redis-memory-server](https://github.com/mhassan1/redis-memory-server) - Starts a real Redis server from Node.js for tests.
+- [miniredis](https://github.com/alicebob/miniredis) - Redis test server written in Go, for Go tests.
+- [fakeredis-py](https://github.com/cunla/fakeredis-py) - Redis in pure Python, without a server.
+- [ioredis-mock](https://github.com/stipsan/ioredis-mock) - In-memory stand-in for the ioredis client.
+- [dynalite](https://github.com/architect/dynalite) - Implementation of Amazon DynamoDB on top of LevelDB.
+- [bigquery-emulator](https://github.com/goccy/bigquery-emulator) - Server that answers Google BigQuery requests on your machine.
+- [cloud-spanner-emulator](https://github.com/GoogleCloudPlatform/cloud-spanner-emulator) - Emulator for Google Cloud Spanner.
+- [fakesnow](https://github.com/tekumara/fakesnow) - Runs and mocks Snowflake databases locally.
 
 **[Back to top](#contents)**
