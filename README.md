@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**46 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**54 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -17,6 +17,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Real Services in Containers](#real-services-in-containers)
 - [Payments](#payments)
 - [Other SaaS APIs](#other-saas-apis)
+- [Email](#email)
 
 ## How to Choose
 
@@ -112,5 +113,20 @@ Local copies of the services that apps depend on.
 
 - [emulate](https://github.com/vercel-labs/emulate) - Local stand-ins for services such as Vercel, GitHub, Google and Slack.
 - [api-emulator](https://github.com/jsj/api-emulator) - Local copies of several APIs with data that you can seed and reset.
+
+**[Back to top](#contents)**
+
+## Email
+
+Catch every email before it reaches a person.
+
+- [mailpit](https://github.com/axllent/mailpit) - Test mail server with a web page and an API to look at each message.
+- [maildev](https://github.com/maildev/maildev) - SMTP server with a web page for testing the emails of your project.
+- [smtp4dev](https://github.com/rnwood/smtp4dev) - Fake SMTP server for Windows, Linux, macOS and Docker.
+- [greenmail](https://github.com/greenmail-mail-test/greenmail) - Mail server for Java tests that can send, receive and check messages.
+- [mailcatcher](https://github.com/sj26/mailcatcher) - Catches every message sent to it and shows it in a web page.
+- [inbucket](https://github.com/inbucket/inbucket) - Accepts mail for any address and shows it on the web, over REST and over POP3.
+- [fake-smtp-server](https://github.com/gessnerfl/fake-smtp-server) - SMTP server that stores mail in memory and shows it in a web page.
+- [mailtutan](https://github.com/mailtutan/mailtutan) - SMTP server in Rust that receives test mail without sending it on.
 
 **[Back to top](#contents)**
