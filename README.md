@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**97 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**104 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -23,6 +23,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Webhooks, Queues and Networks](#webhooks-queues-and-networks)
 - [AI Models and AI APIs](#ai-models-and-ai-apis)
 - [Blockchain](#blockchain)
+- [CI and Kubernetes](#ci-and-kubernetes)
 
 ## How to Choose
 
@@ -211,5 +212,19 @@ Test networks on your machine.
 - [foundry](https://github.com/foundry-rs/foundry) - Ethereum toolkit with Anvil, a fast local node.
 - [hardhat](https://github.com/NomicFoundation/hardhat) - Ethereum development environment for running and testing contracts.
 - [surfpool](https://github.com/solana-foundation/surfpool) - Local Solana network that can read the state of the main network.
+
+**[Back to top](#contents)**
+
+## CI and Kubernetes
+
+Pipelines and clusters without a cloud account.
+
+- [act](https://github.com/nektos/act) - Runs your GitHub Actions locally.
+- [gitlab-ci-local](https://github.com/firecow/gitlab-ci-local) - Runs GitLab pipelines locally.
+- [minikube](https://github.com/kubernetes/minikube) - Runs a Kubernetes cluster on your computer.
+- [kind](https://github.com/kubernetes-sigs/kind) - Runs Kubernetes clusters with Docker containers as nodes.
+- [k3s](https://github.com/k3s-io/k3s) - Small Kubernetes in one file.
+- [k3d](https://github.com/k3d-io/k3d) - Runs k3s clusters in Docker.
+- [kwok](https://github.com/kubernetes-sigs/kwok) - Simulates thousands of Kubernetes nodes without running them.
 
 **[Back to top](#contents)**
