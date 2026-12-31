@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**60 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**76 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -19,6 +19,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Other SaaS APIs](#other-saas-apis)
 - [Email](#email)
 - [Logins and Identity](#logins-and-identity)
+- [HTTP and gRPC Mocking](#http-and-grpc-mocking)
 
 ## How to Choose
 
@@ -142,5 +143,28 @@ Login servers that accept test users.
 - [oidc-provider-mock](https://github.com/geigerzaehler/oidc-provider-mock) - OpenID provider in Python for testing a login.
 - [cognito-local](https://github.com/jagregory/cognito-local) - Offline emulator for Amazon Cognito.
 - [glauth](https://github.com/glauth/glauth) - Small LDAP server for development, home use and CI.
+
+**[Back to top](#contents)**
+
+## HTTP and gRPC Mocking
+
+Build a stand-in for any API.
+
+- [wiremock](https://github.com/wiremock/wiremock) - Mocks HTTP APIs with rules that you write in Java or JSON.
+- [WireMock.Net](https://github.com/wiremock/WireMock.Net) - WireMock for .NET.
+- [mockserver-monorepo](https://github.com/mock-server/mockserver-monorepo) - Mocks, records and disturbs the HTTP services that your app talks to.
+- [msw](https://github.com/mswjs/msw) - Mocks API calls in the browser and in Node.js without changing your code.
+- [mockoon](https://github.com/mockoon/mockoon) - Desktop app and command line tool for making mock APIs.
+- [json-server](https://github.com/typicode/json-server) - Turns a JSON file into a REST API.
+- [prism](https://github.com/stoplightio/prism) - Makes a mock server from an OpenAPI file.
+- [microcks](https://github.com/microcks/microcks) - Makes mocks and tests from OpenAPI, AsyncAPI, gRPC, GraphQL and Postman files.
+- [hoverfly](https://github.com/SpectoLabs/hoverfly) - Records real API traffic and plays it back.
+- [mountebank](https://github.com/mountebank-testing/mountebank) - Test doubles for services over several network protocols.
+- [mockttp](https://github.com/httptoolkit/mockttp) - Intercepts and changes HTTP requests in JavaScript tests.
+- [nock](https://github.com/nock/nock) - Mocks HTTP requests in Node.js tests.
+- [counterfact](https://github.com/pmcelhaney/counterfact) - Mock server from an OpenAPI file, with answers that you change in TypeScript.
+- [smocker](https://github.com/smocker-dev/smocker) - HTTP mock server with a web page and mocks in YAML.
+- [go-httpbin](https://github.com/mccutchen/go-httpbin) - Server that sends back your request, for testing HTTP clients.
+- [gripmock](https://github.com/bavix/gripmock) - Mock server for gRPC services.
 
 **[Back to top](#contents)**
