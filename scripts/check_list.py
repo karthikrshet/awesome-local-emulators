@@ -16,6 +16,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -29,6 +30,7 @@ NOT_PROJECTS = {
     "Related Lists", "More Awesome Lists", "Contributing", "License",
 }
 MAX_AGE_DAYS = 730
+RETRY_AFTER = (2, 5, 15)  # seconds, when GitHub has a short problem
 TOP = 10
 
 
@@ -79,13 +81,19 @@ def fetch(repo: str) -> dict | None:
     )
     if os.environ.get("GITHUB_TOKEN"):
         request.add_header("Authorization", "Bearer " + os.environ["GITHUB_TOKEN"])
-    try:
-        with urllib.request.urlopen(request, timeout=20) as response:
-            return json.load(response)
-    except urllib.error.HTTPError as error:
-        if error.code == 404:
-            return None
-        raise
+    for wait in (*RETRY_AFTER, None):
+        try:
+            with urllib.request.urlopen(request, timeout=20) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return None
+            if wait is None or error.code < 500:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if wait is None:
+                raise
+        time.sleep(wait)
 
 
 def short(stars: int) -> str:
