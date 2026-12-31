@@ -6,12 +6,13 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**13 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**19 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
 - [How to Choose](#how-to-choose)
 - [Cloud Platforms](#cloud-platforms)
+- [Object Storage](#object-storage)
 
 ## How to Choose
 
@@ -39,5 +40,18 @@ Local copies of AWS, Azure, Google Cloud, Cloudflare and app platforms.
 - [supabase](https://github.com/supabase/supabase) - Postgres development platform that you can run on your own machine.
 - [cli](https://github.com/supabase/cli) - Starts the full Supabase stack locally and manages database migrations.
 - [appwrite](https://github.com/appwrite/appwrite) - Backend platform with logins, databases, storage and functions that you can host yourself.
+
+**[Back to top](#contents)**
+
+## Object Storage
+
+Servers that speak the S3 or Google Cloud Storage API.
+
+- [S3Mock](https://github.com/adobe/S3Mock) - Small server with a subset of the Amazon S3 API for integration tests.
+- [gofakes3](https://github.com/johannesboyne/gofakes3) - Fake S3 server and testing library in Go.
+- [s3proxy](https://github.com/gaul/s3proxy) - Answers S3 requests from a local folder or from another storage service.
+- [fake-gcs-server](https://github.com/fsouza/fake-gcs-server) - Emulator for the Google Cloud Storage API, as a Go library or a Docker image.
+- [seaweedfs](https://github.com/seaweedfs/seaweedfs) - Distributed file system with an S3 API that also runs on one machine.
+- [rustfs](https://github.com/rustfs/rustfs) - Object storage written in Rust with an S3 API.
 
 **[Back to top](#contents)**
