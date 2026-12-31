@@ -6,10 +6,11 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**114 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**114 hand-picked projects**, checked every week for dead links, archived projects and missing licences. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
+- [Most Starred](#most-starred)
 - [How to Choose](#how-to-choose)
 - [Cloud Platforms](#cloud-platforms)
 - [Object Storage](#object-storage)
@@ -25,6 +26,16 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Blockchain](#blockchain)
 - [CI and Kubernetes](#ci-and-kubernetes)
 - [Computers, Phones and Boards](#computers-phones-and-boards)
+- [Related Lists](#related-lists)
+- [More Awesome Lists](#more-awesome-lists)
+- [Contributing](#contributing)
+
+## Most Starred
+
+The ten projects in this list with the most stars on GitHub. This table updates itself every week.
+
+<!-- stars:start -->
+<!-- stars:end -->
 
 ## How to Choose
 
@@ -246,3 +257,49 @@ Whole machines in software.
 - [renode](https://github.com/renode/renode) - Simulates boards and networks of embedded devices.
 
 **[Back to top](#contents)**
+
+## Related Lists
+
+- [awesome-localstack](https://github.com/localstack/awesome-localstack) - Tools and articles about LocalStack.
+
+**[Back to top](#contents)**
+
+## More Awesome Lists
+
+Other curated lists from the same maintainer:
+
+- [Awesome Open Source Projects](https://github.com/karthikrshet/awesome-open-source-projects) - open source projects by the curator and by anyone who adds one.
+- [Awesome Final Year Projects](https://github.com/karthikrshet/awesome-final-year-projects) - projects that computer science students can run, study and build on.
+- [Awesome Indian Language AI](https://github.com/karthikrshet/awesome-indian-language-ai) - speech, translation and language model tools for Indian languages.
+- [Awesome MCP Security](https://github.com/karthikrshet/awesome-mcp-security) - scanners, gateways and guardrails for MCP servers and AI agents.
+- [Awesome AI Agent Reliability](https://github.com/karthikrshet/awesome-ai-agent-reliability) - open-source tools for making AI agents reliable in production.
+- [Awesome Claude Skills](https://github.com/karthikrshet/awesome-claude-skills) - Claude skills, Claude Code plugins and agent skills.
+- [Awesome Coding Agents](https://github.com/karthikrshet/awesome-coding-agents) - open-source AI coding agents and the tools around them.
+- [Awesome Indian Payments](https://github.com/karthikrshet/awesome-indian-payments) - open-source SDKs and tools for building payments in India.
+
+**[Back to top](#contents)**
+
+## Contributing
+
+Do you know a project that belongs here, or did you make one? Add it in five steps:
+
+1. Star this repository.
+2. [Open README.md for editing](https://github.com/karthikrshet/awesome-local-emulators/edit/main/README.md). GitHub makes a copy for you.
+3. Go to the section that fits, and add one line at the end of it:
+
+   ```
+   - [repo-name](https://github.com/owner/repo-name) - One sentence on what it does, ending with a period.
+   ```
+
+4. Press **Commit changes**, then **Propose changes**, then **Create pull request**. Use the title `Add repo-name`.
+5. Wait for the check. It tells you if something needs a fix.
+
+You do not need to change the number of projects or the star table, because they update themselves. The [contributing guide](CONTRIBUTING.md) has the rules and the steps for the command line.
+
+Found a broken link or an archived project? [Open an issue](https://github.com/karthikrshet/awesome-local-emulators/issues/new/choose).
+
+## License
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)
+
+Curated by [Karthik Rajesh Shet](https://github.com/karthikrshet) ([karthikshet.com](https://karthikshet.com)). The list includes some of his own projects. To the extent possible under law, the curator has waived all copyright to this list.
