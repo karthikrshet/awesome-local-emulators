@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**94 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**97 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -22,6 +22,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [HTTP and gRPC Mocking](#http-and-grpc-mocking)
 - [Webhooks, Queues and Networks](#webhooks-queues-and-networks)
 - [AI Models and AI APIs](#ai-models-and-ai-apis)
+- [Blockchain](#blockchain)
 
 ## How to Choose
 
@@ -200,5 +201,15 @@ Run a model yourself, or replace the AI with fixed answers.
 - [mockllm](https://github.com/StacklokLabs/mockllm) - Answers OpenAI and Anthropic requests from a YAML file.
 - [mock-openai-api](https://github.com/zerob13/mock-openai-api) - Records AI answers and plays them back in the OpenAI and Anthropic formats.
 - [llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) - Behaves like a vLLM server without a GPU or a model.
+
+**[Back to top](#contents)**
+
+## Blockchain
+
+Test networks on your machine.
+
+- [foundry](https://github.com/foundry-rs/foundry) - Ethereum toolkit with Anvil, a fast local node.
+- [hardhat](https://github.com/NomicFoundation/hardhat) - Ethereum development environment for running and testing contracts.
+- [surfpool](https://github.com/solana-foundation/surfpool) - Local Solana network that can read the state of the main network.
 
 **[Back to top](#contents)**
