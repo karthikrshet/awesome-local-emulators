@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**54 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**60 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -18,6 +18,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Payments](#payments)
 - [Other SaaS APIs](#other-saas-apis)
 - [Email](#email)
+- [Logins and Identity](#logins-and-identity)
 
 ## How to Choose
 
@@ -128,5 +129,18 @@ Catch every email before it reaches a person.
 - [inbucket](https://github.com/inbucket/inbucket) - Accepts mail for any address and shows it on the web, over REST and over POP3.
 - [fake-smtp-server](https://github.com/gessnerfl/fake-smtp-server) - SMTP server that stores mail in memory and shows it in a web page.
 - [mailtutan](https://github.com/mailtutan/mailtutan) - SMTP server in Rust that receives test mail without sending it on.
+
+**[Back to top](#contents)**
+
+## Logins and Identity
+
+Login servers that accept test users.
+
+- [mock-oauth2-server](https://github.com/navikt/mock-oauth2-server) - OAuth2 and OpenID Connect server for JVM tests and Docker Compose.
+- [oauth2-mock-server](https://github.com/axa-group/oauth2-mock-server) - OAuth 2 server for development and tests in Node.js.
+- [oidc-server-mock](https://github.com/Soluto/oidc-server-mock) - OpenID Connect server with users and clients that you set in a file.
+- [oidc-provider-mock](https://github.com/geigerzaehler/oidc-provider-mock) - OpenID provider in Python for testing a login.
+- [cognito-local](https://github.com/jagregory/cognito-local) - Offline emulator for Amazon Cognito.
+- [glauth](https://github.com/glauth/glauth) - Small LDAP server for development, home use and CI.
 
 **[Back to top](#contents)**
