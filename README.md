@@ -122,7 +122,7 @@ The real software, started and cleaned up for you.
 - [testcontainers-node](https://github.com/testcontainers/testcontainers-node) - Throwaway containers for tests in Node.js.
 - [testcontainers-python](https://github.com/testcontainers/testcontainers-python) - Throwaway containers for tests in Python.
 - [testcontainers-go](https://github.com/testcontainers/testcontainers-go) - Throwaway containers for tests in Go.
-- [podman](https://github.com/containers/podman) - Runs containers and pods without a background service.
+- [podman](https://github.com/podman-container-tools/podman) - Runs containers and pods without a background service.
 
 **[Back to top](#contents)**
 
@@ -152,12 +152,11 @@ Catch every email before it reaches a person.
 
 - [mailpit](https://github.com/axllent/mailpit) - Test mail server with a web page and an API to look at each message.
 - [maildev](https://github.com/maildev/maildev) - SMTP server with a web page for testing the emails of your project.
-- [smtp4dev](https://github.com/rnwood/smtp4dev) - Fake SMTP server for Windows, Linux, macOS and Docker.
+- [smtp4dev](https://github.com/smtp4dev/smtp4dev) - Fake SMTP server for Windows, Linux, macOS and Docker.
 - [greenmail](https://github.com/greenmail-mail-test/greenmail) - Mail server for Java tests that can send, receive and check messages.
 - [mailcatcher](https://github.com/sj26/mailcatcher) - Catches every message sent to it and shows it in a web page.
 - [inbucket](https://github.com/inbucket/inbucket) - Accepts mail for any address and shows it on the web, over REST and over POP3.
 - [fake-smtp-server](https://github.com/gessnerfl/fake-smtp-server) - SMTP server that stores mail in memory and shows it in a web page.
-- [mailtutan](https://github.com/mailtutan/mailtutan) - SMTP server in Rust that receives test mail without sending it on.
 
 **[Back to top](#contents)**
 
@@ -190,7 +189,7 @@ Build a stand-in for any API.
 - [mountebank](https://github.com/mountebank-testing/mountebank) - Test doubles for services over several network protocols.
 - [mockttp](https://github.com/httptoolkit/mockttp) - Intercepts and changes HTTP requests in JavaScript tests.
 - [nock](https://github.com/nock/nock) - Mocks HTTP requests in Node.js tests.
-- [counterfact](https://github.com/pmcelhaney/counterfact) - Mock server from an OpenAPI file, with answers that you change in TypeScript.
+- [api-simulator](https://github.com/counterfact/api-simulator) - Counterfact, a mock server from an OpenAPI file, with answers that you change in TypeScript.
 - [smocker](https://github.com/smocker-dev/smocker) - HTTP mock server with a web page and mocks in YAML.
 - [go-httpbin](https://github.com/mccutchen/go-httpbin) - Server that sends back your request, for testing HTTP clients.
 - [gripmock](https://github.com/bavix/gripmock) - Mock server for gRPC services.
@@ -223,7 +222,6 @@ Run a model yourself, or replace the AI with fixed answers.
 - [aimock](https://github.com/CopilotKit/aimock) - Mock server for AI apps with fixed answers for many providers and protocols.
 - [llm-mock](https://github.com/piyook/llm-mock) - Local server that answers like the OpenAI, Anthropic and Gemini APIs.
 - [mock-llm](https://github.com/dwmkerr/mock-llm) - Mocks OpenAI, MCP and A2A answers from a YAML file.
-- [mockllm](https://github.com/StacklokLabs/mockllm) - Answers OpenAI and Anthropic requests from a YAML file.
 - [mock-openai-api](https://github.com/zerob13/mock-openai-api) - Records AI answers and plays them back in the OpenAI and Anthropic formats.
 - [llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) - Behaves like a vLLM server without a GPU or a model.
 
