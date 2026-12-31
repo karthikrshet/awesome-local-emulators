@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**76 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**83 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -20,6 +20,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Email](#email)
 - [Logins and Identity](#logins-and-identity)
 - [HTTP and gRPC Mocking](#http-and-grpc-mocking)
+- [Webhooks, Queues and Networks](#webhooks-queues-and-networks)
 
 ## How to Choose
 
@@ -166,5 +167,19 @@ Build a stand-in for any API.
 - [smocker](https://github.com/smocker-dev/smocker) - HTTP mock server with a web page and mocks in YAML.
 - [go-httpbin](https://github.com/mccutchen/go-httpbin) - Server that sends back your request, for testing HTTP clients.
 - [gripmock](https://github.com/bavix/gripmock) - Mock server for gRPC services.
+
+**[Back to top](#contents)**
+
+## Webhooks, Queues and Networks
+
+Receive callbacks, send messages and break the connection on purpose.
+
+- [webhook.site](https://github.com/webhooksite/webhook.site) - Gives you an address that shows every request sent to it.
+- [webhook-tester](https://github.com/tarampampam/webhook-tester) - Shows incoming webhooks and lets you choose the answer.
+- [elasticmq](https://github.com/softwaremill/elasticmq) - Message queue in memory with the Amazon SQS API.
+- [goaws](https://github.com/Admiral-Piett/goaws) - Local copy of Amazon SQS and SNS.
+- [nats-server](https://github.com/nats-io/nats-server) - Small messaging server that starts from one file.
+- [toxiproxy](https://github.com/Shopify/toxiproxy) - Adds delays, timeouts and lost connections between your app and a service.
+- [k6](https://github.com/grafana/k6) - Sends load to your local service from a script.
 
 **[Back to top](#contents)**
