@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**44 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**46 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -16,6 +16,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Databases](#databases)
 - [Real Services in Containers](#real-services-in-containers)
 - [Payments](#payments)
+- [Other SaaS APIs](#other-saas-apis)
 
 ## How to Choose
 
@@ -102,5 +103,14 @@ Payment gateways that never move money.
 - [localpay](https://github.com/karthikrshet/localpay) - Emulator of the Razorpay API with a test checkout, signed webhooks and failure scenarios.
 - [stripe-mock](https://github.com/stripe/stripe-mock) - Mock server from Stripe that checks your requests against the real API description.
 - [localstripe](https://github.com/adrienverge/localstripe) - Fake Stripe server that remembers what you did, for tests.
+
+**[Back to top](#contents)**
+
+## Other SaaS APIs
+
+Local copies of the services that apps depend on.
+
+- [emulate](https://github.com/vercel-labs/emulate) - Local stand-ins for services such as Vercel, GitHub, Google and Slack.
+- [api-emulator](https://github.com/jsj/api-emulator) - Local copies of several APIs with data that you can seed and reset.
 
 **[Back to top](#contents)**
