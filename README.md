@@ -6,7 +6,7 @@
 
 Testing against a real service costs money, needs keys and breaks without internet. The tools here give you a copy that runs on your laptop or in your CI job. Some copy the whole service, some copy the part that you need for a test, and some run the real software in a container.
 
-**40 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**44 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -15,6 +15,7 @@ Testing against a real service costs money, needs keys and breaks without intern
 - [Object Storage](#object-storage)
 - [Databases](#databases)
 - [Real Services in Containers](#real-services-in-containers)
+- [Payments](#payments)
 
 ## How to Choose
 
@@ -90,5 +91,16 @@ The real software, started and cleaned up for you.
 - [testcontainers-python](https://github.com/testcontainers/testcontainers-python) - Throwaway containers for tests in Python.
 - [testcontainers-go](https://github.com/testcontainers/testcontainers-go) - Throwaway containers for tests in Go.
 - [podman](https://github.com/containers/podman) - Runs containers and pods without a background service.
+
+**[Back to top](#contents)**
+
+## Payments
+
+Payment gateways that never move money.
+
+- [SandPay](https://github.com/karthikrshet/SandPay) - Runs 15 payment gateways on localhost, from Razorpay and PhonePe to Stripe and PayPal.
+- [localpay](https://github.com/karthikrshet/localpay) - Emulator of the Razorpay API with a test checkout, signed webhooks and failure scenarios.
+- [stripe-mock](https://github.com/stripe/stripe-mock) - Mock server from Stripe that checks your requests against the real API description.
+- [localstripe](https://github.com/adrienverge/localstripe) - Fake Stripe server that remembers what you did, for tests.
 
 **[Back to top](#contents)**
