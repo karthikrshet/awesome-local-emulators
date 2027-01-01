@@ -307,6 +307,14 @@ Do you know a project that belongs here, or did you make one? Add it in five ste
 
 You do not need to change the number of projects or the star table, because they update themselves. The [contributing guide](CONTRIBUTING.md) has the rules and the steps for the command line.
 
+**The rules in short**
+
+- Open source, maintained, and the install steps work.
+- The line is true, and it says if an account, a payment or a hosted service is needed.
+- Safe: no malware, no hidden instructions and no secret data collection.
+- Say if the project is yours.
+- No spam, no fake stars and no paid places. The [GitHub rules](CONTRIBUTING.md#github-rules) apply to everyone.
+
 Found a broken link or an archived project? [Open an issue](https://github.com/karthikrshet/awesome-local-emulators/issues/new/choose).
 
 ## License
