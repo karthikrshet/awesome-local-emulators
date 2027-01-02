@@ -37,14 +37,14 @@ The ten projects in this list with the most stars on GitHub. This table updates 
 <!-- stars:start -->
 | Project | Stars | What it does |
 |---|---|---|
-| [ollama](https://github.com/ollama/ollama) | 192.1k | Downloads and runs open models on your computer, with an API. |
-| [scrcpy](https://github.com/Genymobile/scrcpy) | 159.9k | Shows and controls an Android phone from your computer. |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 141.5k | Runs language models in C and C++ on normal hardware, with an OpenAI-style server. |
-| [supabase](https://github.com/supabase/supabase) | 116.7k | Postgres development platform that you can run on your own machine. |
+| [ollama](https://github.com/ollama/ollama) | 192.2k | Downloads and runs open models on your computer, with an API. |
+| [scrcpy](https://github.com/Genymobile/scrcpy) | 160.0k | Shows and controls an Android phone from your computer. |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 141.6k | Runs language models in C and C++ on normal hardware, with an OpenAI-style server. |
+| [supabase](https://github.com/supabase/supabase) | 116.8k | Postgres development platform that you can run on your own machine. |
 | [gpt4all](https://github.com/nomic-ai/gpt4all) | 77.3k | Desktop app and Python library for running language models on a laptop. |
 | [json-server](https://github.com/typicode/json-server) | 75.7k | Turns a JSON file into a REST API. |
 | [act](https://github.com/nektos/act) | 73.1k | Runs your GitHub Actions locally. |
-| [appwrite](https://github.com/appwrite/appwrite) | 59.6k | Backend platform with logins, databases, storage and functions that you can host yourself. |
+| [appwrite](https://github.com/appwrite/appwrite) | 59.7k | Backend platform with logins, databases, storage and functions that you can host yourself. |
 | [windows](https://github.com/dockur/windows) | 54.7k | Runs Windows in a Docker container that you open in the browser. |
 | [LocalAI](https://github.com/mudler/LocalAI) | 51.3k | Local server with the OpenAI API for text, images and speech. |
 <!-- stars:end -->
