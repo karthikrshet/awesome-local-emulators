@@ -294,7 +294,7 @@ Other curated lists from the same maintainer:
 
 Do you know a project that belongs here, or did you make one? Add it in five steps:
 
-1. Star this repository.
+1. Star this repository, and please follow the author, [karthikrshet](https://github.com/karthikrshet).
 2. [Open README.md for editing](https://github.com/karthikrshet/awesome-local-emulators/edit/main/README.md). GitHub makes a copy for you.
 3. Go to the section that fits, and add one line at the end of it:
 
